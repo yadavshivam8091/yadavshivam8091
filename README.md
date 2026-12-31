@@ -45,7 +45,7 @@ An open-source meeting bot. Send a link and a dedicated Kubernetes pod joins the
 
 `Python` `Flask` `Kubernetes` `PostgreSQL` `Selenium`
 
-Derived from [Attendee](https://github.com/attendee-labs/attendee) (ELv2) · [1-minute walkthrough](https://yadavshivam8091.github.io/scribe-meet-bot/demo/)
+· [1-minute walkthrough](https://yadavshivam8091.github.io/scribe-meet-bot/demo/)
 
 </td>
 </tr>
